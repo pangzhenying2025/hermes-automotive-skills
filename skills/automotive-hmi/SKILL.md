@@ -3,6 +3,9 @@ name: automotive-hmi
 description: >
   Expert skill in augmented reality focusing on hmi domain applications. Covers 40 topics across hmi domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [augmented-reality, automotive, automotive-hmi, autosar, haptics, head-up-display, hmi, iso-26262, touchscreen]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Hmi

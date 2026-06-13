@@ -3,6 +3,9 @@ name: automotive-hardware-safety
 description: >
   Calculate and verify diagnostic coverage for safety mechanisms Covers 4 topics across hardware-safety domain. Includes 4 skill files covering .
 tags: [asil, automotive, automotive-hardware-safety, diagnostic-coverage, fmeda, hardware-safety, hardware-software-interface, hsi, integration, iso-26262, lfm, pmhf, safety-mechanisms, spfm]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Hardware Safety

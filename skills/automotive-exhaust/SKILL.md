@@ -3,6 +3,9 @@ name: automotive-exhaust
 description: >
   Expert skill in catalytic converter focusing on exhaust domain applications. Covers 40 topics across exhaust domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-exhaust, autosar, catalytic-converter, dpf, egr, exhaust, iso-26262, scr]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Exhaust

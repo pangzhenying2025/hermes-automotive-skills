@@ -3,6 +3,9 @@ name: automotive-lighting
 description: >
   Expert skill in adaptive lighting focusing on lighting domain applications. Covers 90 topics across lighting domain. Includes 90 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [adaptive-lighting, ambient-lighting, automotive, automotive-lighting, autosar, communication-lighting, exterior-lighting, headlamp-control, interior-lighting, iso-26262, laser-headlights, light-shows, lighting, matrix-led]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Lighting

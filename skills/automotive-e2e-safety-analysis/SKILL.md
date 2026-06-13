@@ -3,6 +3,9 @@ name: automotive-e2e-safety-analysis
 description: >
   Automotive E2E Safety Analysis expertise. Covers 1 topics: E2E Safety Analysis.
 tags: [automotive, automotive-e2e-safety-analysis]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive E2E Safety Analysis

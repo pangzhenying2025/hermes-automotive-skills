@@ -3,6 +3,9 @@ name: automotive-powertrain-chassis
 description: >
   Automotive Powertrain Chassis expertise. Covers 7 topics: Abs Brake Systems, Ecm Engine Control, Eps Steering Systems, Esc Stability Control, Suspension Control.
 tags: [automotive, automotive-powertrain-chassis]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Powertrain Chassis

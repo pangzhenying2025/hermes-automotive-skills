@@ -3,6 +3,9 @@ name: automotive-middleware
 description: >
   Expert in AMQP (Advanced Message Queuing Protocol) middleware for automotive enterprise integration using RabbitMQ and Azure Service Bus. Covers 6 topics across middleware domain. Includes 6 skill files covering AMQP 1.0 OASIS Standard, AUTOSAR Adaptive (comparison), AUTOSAR Adaptive Platform, AWS IoT Core best practices, Apache Qpid Proton, AutomationML for data modeling, Azure IoT Hub protocols, Azure Service Bus protocols and more.
 tags: [adas, amqp, automotive, automotive-middleware, autonomous-driving, autosar, aws, azure, battery, cloud, coap, constrained, dds, digital-twin, dtls, embedded, enterprise, fleet-management, industrial, industry-4.0, iot, iso-26262, manufacturing, mes, middleware, mqtt, opcua, ota, plc, pub-sub, rabbitmq, real-time, robotics, ros2, scada, sensor-fusion, simulation, slam, supply-chain, telemetry, tpms, udp, v2x]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Middleware

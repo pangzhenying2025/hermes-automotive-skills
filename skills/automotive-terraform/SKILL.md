@@ -3,6 +3,9 @@ name: automotive-terraform
 description: >
   Terraform infrastructure for multi-region vehicle cloud deployment. 19 configuration files.
 tags: [automotive, devops, terraform]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Terraform

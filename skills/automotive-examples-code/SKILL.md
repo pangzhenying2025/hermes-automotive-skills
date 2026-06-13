@@ -6,6 +6,9 @@ description: >
   network topologies, multi-region cloud deployment (Terraform/K8s), and automotive protocol demos.
   Use when the user wants real working code for automotive ECUs, ADAS, BMS, or deployment.
 tags: [automotive, examples, code, adas, bms, autosar, terraform, kubernetes]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Code Examples

@@ -3,6 +3,9 @@ name: automotive-uam-evtol
 description: >
   Skill for integrating eVTOL operations into existing airspace systems through UAV Traffic Management (UTM) and advanced air mobility (AAM) airspace frameworks, covering strategic deconfliction, real-time traffic management, communication protocols, and regulatory compliance. Covers 10 topics across uam-evtol domain. Includes 10 skill files covering ACI Vertiport Design Guidelines, ARP4754A - Guidelines for Development of Civil Aircraft and Systems, ARP4761 - Guidelines for Safety Assessment of Civil Airborne Systems, ASTM F3269 - Standard Practice for Methods to Safely Bound Flight Behavior of UAS, ASTM F3322 - Standard Specification for Small UAS Parachutes, ASTM F3411 - Standard Specification for Remote ID, ASTM F3548 - Standard Specification for UAS Traffic Management, ASTM F3548 - Standard Specification for UTM UAS Service Supplier and more.
 tags: [automotive, automotive-uam-evtol]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Uam Evtol

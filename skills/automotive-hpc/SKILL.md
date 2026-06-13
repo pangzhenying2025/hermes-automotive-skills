@@ -3,6 +3,9 @@ name: automotive-hpc
 description: >
   Automotive Hpc expertise. Covers 5 topics: Autosar Adaptive, Containerization Orchestration, Hypervisor Virtualization, Safety Certification Hpc, Vehicle Compute Platforms.
 tags: [automotive, automotive-hpc]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Hpc

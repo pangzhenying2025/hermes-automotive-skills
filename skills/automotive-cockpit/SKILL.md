@@ -3,6 +3,9 @@ name: automotive-cockpit
 description: >
   AI-based cabin noise control covering road noise cancellation, engine order cancellation, wind noise reduction, and adaptive algorithm design for automotive environments. Covers 25 topics across cockpit-interior domain. Includes 25 skill files covering AEC-Q104 - Qualification of multichip modules for automotive display drivers, AES standard for active noise control system measurement, AES69 - Spatial audio object coding and rendering, AUTOSAR Adaptive Platform for cockpit domain controllers, Amazon Alexa Auto SDK and Google Assistant Automotive integration guidelines, Apple MFi certification for wireless CarPlay integration, Bluetooth A2DP and LE Audio for wireless headphone connections, CCC Digital Key 3.0 - Car Connectivity Consortium user identification and more.
 tags: [automotive, automotive-cockpit-interior]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Cockpit Interior

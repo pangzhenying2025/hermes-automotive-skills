@@ -3,6 +3,9 @@ name: automotive-embedded
 description: >
   Expert skill in bootloader focusing on embedded domain applications. Covers 241 topics across embedded domain. Includes 241 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-embedded, autosar, bootloader, clock-management, device-drivers, dma, embedded, flash-management, interrupt-handling, iso-26262, low-power-modes, memory-management, microcontroller, peripheral-interfaces, rtos, watchdog]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Embedded

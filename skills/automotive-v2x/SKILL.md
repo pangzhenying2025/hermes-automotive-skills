@@ -3,6 +3,9 @@ name: automotive-v2x
 description: >
   Automotive V2X expertise. Covers 6 topics: Cv2X 5G Integration, V2I Infrastructure, V2V Safety Applications, V2X Protocols Standards, V2X Security Certificates.
 tags: [automotive, automotive-v2x]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive V2X

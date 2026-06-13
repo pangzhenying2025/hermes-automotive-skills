@@ -3,6 +3,9 @@ name: automotive-dynamics
 description: >
   Expert skill in drift dynamics focusing on dynamics domain applications. Covers 151 topics across dynamics domain. Includes 151 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 15622 (Adaptive Cruise Control), ISO 17361 (Lane Departure Warning), ISO 21434, ISO 26262, ISO 26262 (Safety for vehicle dynamics control), SAE J670 (Vehicle Dynamics Terminology).
 tags: [automotive, automotive-dynamics, autosar, control-systems, drift-dynamics, dynamics, handling, iso-26262, matlab-simulink, modeling, motion-control, ride-comfort, simulation, stability-control, steering-systems, suspension-systems, tire-dynamics, trajectory-planning, vehicle-dynamics, vehicle-modeling]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Dynamics

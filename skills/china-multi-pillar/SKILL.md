@@ -3,6 +3,9 @@ name: china-multi-pillar
 description: >
   China standard: Multi Pillar. # "多支柱"标准综合应用指南
 tags: [automotive, china-standards, multi-pillar]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Multi Pillar — China Standard

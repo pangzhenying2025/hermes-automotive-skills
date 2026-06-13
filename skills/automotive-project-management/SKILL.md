@@ -3,6 +3,9 @@ name: automotive-project-management
 description: >
   Comprehensive project planning from initiation to closeout for automotive software projects Covers 2 topics across project-management domain. Includes 2 skill files covering .
 tags: [automotive, automotive-project-management, deployment, documentation, methodology, planning, project-management, release, versioning]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Project Management

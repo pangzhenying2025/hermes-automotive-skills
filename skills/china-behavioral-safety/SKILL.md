@@ -3,6 +3,9 @@ name: china-behavioral-safety
 description: >
   China standard: Behavioral Safety. # IEEE 2846-2022 自动驾驶系统安全假设
 tags: [automotive, china-standards, behavioral-safety]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Behavioral Safety — China Standard

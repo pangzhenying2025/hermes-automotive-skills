@@ -3,6 +3,9 @@ name: automotive-chassis
 description: >
   Expert skill in abs control focusing on chassis domain applications. Covers 135 topics across chassis domain. Includes 135 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [abs-control, auto-hold, automotive, automotive-chassis, autosar, brake-by-wire, brake-distribution, brake-systems, chassis, hill-hold, iso-26262, regenerative-braking, stability-control, traction-control]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Chassis

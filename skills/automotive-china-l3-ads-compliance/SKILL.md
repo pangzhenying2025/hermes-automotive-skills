@@ -3,6 +3,9 @@ name: automotive-china-l3-ads-compliance
 description: >
   Automotive China L3 Ads Compliance expertise. Covers 1 topics: China L3 Ads Compliance.
 tags: [automotive, automotive-china-l3-ads-compliance]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive China L3 Ads Compliance

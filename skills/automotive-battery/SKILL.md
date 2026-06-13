@@ -3,6 +3,9 @@ name: automotive-battery
 description: >
   Expert skill in aging prediction focusing on battery domain applications. Covers 160 topics across battery domain. Includes 160 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [aging-prediction, automotive, automotive-battery, autosar, battery, battery-diagnostics, bms, cell-balancing, charging-control, fast-charging, iso-26262, safety-monitoring, soc-estimation, soh-estimation, thermal-management]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Battery

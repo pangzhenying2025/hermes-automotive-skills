@@ -3,6 +3,9 @@ name: automotive-scripts
 description: >
   Setup, generation, validation, and deployment scripts. 5 Python files, 8 shell scripts.
 tags: [automotive, tools, scripts]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Scripts

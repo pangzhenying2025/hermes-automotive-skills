@@ -3,6 +3,9 @@ name: automotive-china-l2-adas-compliance
 description: >
   Automotive China L2 Adas Compliance expertise. Covers 1 topics: China L2 Adas Compliance.
 tags: [automotive, automotive-china-l2-adas-compliance]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive China L2 Adas Compliance

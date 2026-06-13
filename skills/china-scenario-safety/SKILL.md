@@ -3,6 +3,9 @@ name: china-scenario-safety
 description: >
   China standard: Scenario Safety. # 场景安全评估框架 — ISO 34501/34502 + ISO 34503/34504/34505
 tags: [automotive, china-standards, scenario-safety]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Scenario Safety — China Standard

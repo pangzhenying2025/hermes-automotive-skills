@@ -3,6 +3,9 @@ name: automotive-workflows
 description: >
   86 development workflow definitions for ADAS, AUTOSAR, safety, cybersecurity, and testing processes.
 tags: [automotive, workflows, adas, autosar, safety, testing]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Development Workflows

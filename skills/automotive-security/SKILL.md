@@ -3,6 +3,9 @@ name: automotive-security
 description: >
   Expert skill in authentication focusing on security domain applications. Covers 198 topics across security domain. Includes 198 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [authentication, automotive, automotive-security, autosar, cybersecurity, encryption, intrusion-detection, iso-26262, key-management, penetration-testing, secure-boot, secure-communication, secure-ota, security, threat-modeling, vulnerability-assessment]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Security

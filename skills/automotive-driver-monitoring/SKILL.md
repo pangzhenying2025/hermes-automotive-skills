@@ -3,6 +3,9 @@ name: automotive-driver-monitoring
 description: >
   Expert skill in attention monitoring focusing on driver-monitoring domain applications. Covers 30 topics across driver-monitoring domain. Includes 30 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [attention-monitoring, automotive, automotive-driver-monitoring, autosar, driver-monitoring, drowsiness-detection, gaze-tracking, iso-26262]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Driver Monitoring

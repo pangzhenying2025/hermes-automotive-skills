@@ -3,6 +3,9 @@ name: automotive-regulatory-compliance
 description: >
   Euro NCAP ADAS requirements, General Safety Regulation (GSR), AEB mandate timelines Covers 20 topics across regulatory-compliance domain. Includes 20 skill files covering EU Type Approval, FMVSS, GB Standards, UNECE WP.29.
 tags: [adas-regulation, automotive, automotive-regulatory-compliance, autonomous-vehicle-regulation, battery-passport-compliance, china-nev-policy, data-privacy-automotive, end-of-life-vehicles, epa-cafe-standards, epr-extended-producer, eu-battery-regulation-compliance, euro-7-emissions, ev-safety-regulation, functional-safety-homologation, homologation-process, noise-regulation, regulatory, regulatory-compliance, rohs-reach-compliance, type-approval-workflow, un-r155-compliance, un-r156-compliance, un-r157-alks, wltp-testing]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Regulatory Compliance

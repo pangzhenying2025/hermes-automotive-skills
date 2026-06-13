@@ -3,6 +3,9 @@ name: automotive-comfort
 description: >
   Expert skill in ambient lighting focusing on comfort domain applications. Covers 40 topics across comfort domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [ambient-lighting, automotive, automotive-comfort, autosar, comfort, fragrance, iso-26262, massage-seats, sound-experience]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Comfort

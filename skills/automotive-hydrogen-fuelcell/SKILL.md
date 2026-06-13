@@ -3,6 +3,9 @@ name: automotive-hydrogen-fuelcell
 description: >
   Expert skill in FCEV (Fuel Cell Electric Vehicle) drivetrain architecture, component integration, and power flow management. Covers 15 topics across hydrogen-fuelcell domain. Includes 15 skill files covering ATEX directive (Explosion-proof components), AUTOSAR Adaptive Platform, AUTOSAR Adaptive Platform R23-11, AUTOSAR Classic Platform R4.4, CSA/ANSI HGV 2 (Compressed hydrogen storage), DOE technical targets (8000 hrs / 240,000 km lifetime), DOT regulations (49 CFR Part 180 for H2 transport), ECE R134 (Hydrogen propulsion system safety) and more.
 tags: [700-bar, accelerated-stress-testing, accelerated-testing, air-compressor, atex, automotive, automotive-hydrogen-fuelcell, autosar, balance-of-plant, battery-soc, cell-voltage-monitoring, cold-start, cooling-system, copv, crash-safety, dc-dc-converter, degradation-modeling, diagnostics, distribution, durability, ece-r134, eis, electrochemistry, electrolysis, embedded-control, emc, energy-management, environmental-testing, fault-detection, fcev, green-hydrogen, humidification, humidifier, hybridization, hydrogen-fuelcell, hydrogen-storage, irda, iso-23273, iso-26262, lcoh, leak-detection, lifetime-prediction, mea, pem, polarization-curve, power-management, power-split, pre-cooling, production, prognostics, real-time, recirculation, recirculation-pump, refueling-protocol, refueling-stations, regenerative-braking, renewable-energy, sae-j2601, safety, safety-standards, stack-control, state-machine, station-architecture, stoichiometry, supply-chain, system-architecture, testing, thermal-management, transport, type-iv-tank, validation, valves-sensors, waste-heat-recovery, water-management, well-to-wheel]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Hydrogen Fuelcell

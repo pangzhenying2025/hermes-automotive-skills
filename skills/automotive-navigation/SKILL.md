@@ -3,6 +3,9 @@ name: automotive-navigation
 description: >
   Expert skill in map updates focusing on navigation domain applications. Covers 40 topics across navigation domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-navigation, autosar, iso-26262, map-updates, navigation, poi, real-time-traffic, routing]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Navigation

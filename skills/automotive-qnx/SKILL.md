@@ -3,6 +3,9 @@ name: automotive-qnx
 description: >
   Advanced QNX Neutrino RTOS development patterns for automotive applications Covers 2 topics across qnx domain. Includes 2 skill files covering .
 tags: [automotive, automotive-qnx, microkernel, neutrino, posix, qnx, rtos]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Qnx

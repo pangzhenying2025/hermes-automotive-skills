@@ -3,6 +3,9 @@ name: automotive-satellite
 description: >
   Skill for implementing vehicle over-the-air (OTA) software update systems using satellite connectivity, covering update distribution architecture, delta compression, multicast delivery, update scheduling, security, and hybrid cellular-satellite delivery strategies for global vehicle fleets. Covers 8 topics across satellite-connectivity domain. Includes 8 skill files covering 3GPP TS 22.101 - eCall over IMS Requirements, 3GPP TS 22.261 - Service Requirements for 5G NTN, 3GPP TS 23.501 - 5G System Architecture (multi-access support), 3GPP TS 23.502 - 5G Procedures for Non-3GPP Access, 3GPP TS 36.440 - eMBMS (evolved Multimedia Broadcast Multicast), 3GPP TS 38.821 - NR NTN (Non-Terrestrial Networks), ADASIS v3 - Advanced Driver Assistance Systems Interface Specification, CEN EN 15722 - eCall Minimum Set of Data (MSD) and more.
 tags: [automotive, automotive-satellite-connectivity]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Satellite Connectivity

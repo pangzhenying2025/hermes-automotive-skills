@@ -3,6 +3,9 @@ name: automotive-ev-tools
 description: >
   Expert skill in battery pack design for automotive EVs, covering cell selection, module layout, thermal management, and safety analysis. Covers 5 topics across ev-tools domain. Includes 5 skill files covering ASPICE Level 2/3 for software process, ASPICE Level 3, AUTOSAR 4.4, AUTOSAR 4.4 for software architecture, IEC 61851 EV charging systems, IEC 63110 Management of EV charging infrastructure, IPC-2221 PCB design standards, ISO 12405 Lithium-ion battery testing and more.
 tags: [automotive, automotive-ev-tools, battery-management, battery-modeling, battery-pack-design, can-bus, cell-balancing, cell-selection, charging-infrastructure, degradation, electrochemical, ev-tools, iso-15118, iso-26262, libresolar, modular-bms, mppt, ocpp, open-hardware, openbms, pybamm, safety-analysis, smart-charging, soc-estimation, stm32, thermal, thermal-management, thingset-protocol, websocket, weight-optimization]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Ev Tools

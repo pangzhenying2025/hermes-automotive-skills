@@ -3,6 +3,9 @@ name: automotive-commands
 description: >
   192 automation scripts for 33 command categories: testing, diagnostics, ADAS, AUTOSAR, safety, etc.
 tags: [automotive, commands, scripts, automation]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Commands

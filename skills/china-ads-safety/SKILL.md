@@ -3,6 +3,9 @@ name: china-ads-safety
 description: >
   China standard: Ads Safety. # ADS 自动驾驶系统安全要求（强制性国标草案）
 tags: [automotive, china-standards, ads-safety]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Ads Safety — China Standard

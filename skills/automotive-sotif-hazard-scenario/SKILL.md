@@ -3,6 +3,9 @@ name: automotive-sotif-hazard-scenario
 description: >
   Automotive Sotif Hazard Scenario expertise. Covers 1 topics: Sotif Hazard Scenario.
 tags: [automotive, automotive-sotif-hazard-scenario]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Sotif Hazard Scenario

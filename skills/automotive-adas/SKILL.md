@@ -3,6 +3,9 @@ name: automotive-adas
 description: >
   Automotive Adas expertise. Covers 7 topics: Adas Features Implementation, Autosar Adas Integration, Camera Processing Vision, Hd Maps Localization, Path Planning Control.
 tags: [automotive, automotive-adas]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Adas

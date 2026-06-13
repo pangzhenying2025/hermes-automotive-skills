@@ -3,6 +3,9 @@ name: automotive-parking
 description: >
   Expert skill in park assist focusing on parking domain applications. Covers 40 topics across parking domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-parking, autosar, iso-26262, park-assist, parking, parking-sensors, remote-parking, valet-parking]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Parking

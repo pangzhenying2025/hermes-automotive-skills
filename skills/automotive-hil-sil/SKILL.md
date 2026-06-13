@@ -3,6 +3,9 @@ name: automotive-hil-sil
 description: >
   CAN bus communication testing and validation for automotive networks Covers 9 topics across hil-sil domain. Includes 9 skill files covering .
 tags: [automotive, automotive-hil-sil]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Hil Sil

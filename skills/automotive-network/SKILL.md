@@ -3,6 +3,9 @@ name: automotive-network
 description: >
   Expert skill in bandwidth optimization focusing on network domain applications. Covers 194 topics across network domain. Includes 194 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-network, autosar, bandwidth-optimization, bridge, bus-monitoring, can, can-fd, ethernet, flexray, gateway, iso-26262, lin, message-scheduling, most, namespace, network, network-management, routing, testing, veth, virtual-network]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Network

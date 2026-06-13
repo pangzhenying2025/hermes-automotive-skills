@@ -3,6 +3,9 @@ name: automotive-logging
 description: >
   DLT (Diagnostic Log and Trace) logging skills for automotive systems Includes 1 skill files covering .
 tags: [automotive, automotive-logging]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Logging

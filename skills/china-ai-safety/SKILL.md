@@ -3,6 +3,9 @@ name: china-ai-safety
 description: >
   China standard: Ai Safety. # AI 安全标准集 — ISO PAS 8800 + ISO/IEC TR 5469
 tags: [automotive, china-standards, ai-safety]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Ai Safety — China Standard

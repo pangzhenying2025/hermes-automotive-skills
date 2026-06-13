@@ -3,6 +3,9 @@ name: automotive-testing
 description: >
   3D metrology and dimensional inspection using laser scanners, CMM, and photogrammetry for battery pack validation Covers 223 topics across testing domain. Includes 223 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [3d-scanning, acceptance-testing, arbin, automotive, automotive-testing, autosar, battery, battery-cycling, capacity, cell-testing, chroma, climate, cmm, cycle-life, daq, data-acquisition, dimensional-inspection, efficiency, emi, environmental, espec, fault-injection, fft, gdt, hil-testing, hioki, integration-testing, iso-16750, iso-26262, keysight, measurement, mechanical, metrology, mil-testing, multi-channel, ni-compactdaq, oscilloscope, performance-testing, point-cloud, power-analysis, quality, random-vibration, regression-testing, ripple, scpi, sensors, shaker-table, sil-testing, sine-sweep, stress-testing, synchronized, system-testing, tektronix, temperature-cycling, test-automation, testing, thermal-chamber, transient, unit-testing, validation, vibration, waveform, yokogawa]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Testing

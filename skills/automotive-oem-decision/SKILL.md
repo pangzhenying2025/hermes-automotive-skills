@@ -3,6 +3,9 @@ name: automotive-oem-decision
 description: >
   Market segmentation, brand equity building, customer perception management for automotive Covers 20 topics across oem-decision-making domain. Includes 20 skill files covering APQP, IATF 16949, ISO 9001, PPAP.
 tags: [automotive, automotive-oem-decision-making, brand-positioning, capex-opex-optimization, competitive-benchmarking, cybersecurity-governance, data-sovereignty, digital-transformation, esg-governance, ip-management, joint-venture-partnerships, m-and-a-strategy, make-vs-buy-analysis, monetization-models, oem, oem-decision-making, product-lifecycle-management, regional-adaptation, sales-operations-planning, stage-gate-process, strategic-planning, supply-chain-strategy, talent-workforce, warranty-aftersales]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Oem Decision Making

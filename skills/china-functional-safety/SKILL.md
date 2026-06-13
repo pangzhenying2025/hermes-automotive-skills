@@ -3,6 +3,9 @@ name: china-functional-safety
 description: >
   China standard: Functional Safety. # GB/T 34590-2022 道路车辆 功能安全（12部分）
 tags: [automotive, china-standards, functional-safety]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Functional Safety — China Standard

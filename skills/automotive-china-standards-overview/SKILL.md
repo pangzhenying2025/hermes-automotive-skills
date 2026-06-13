@@ -3,6 +3,9 @@ name: automotive-china-standards-overview
 description: >
   Automotive China Standards Overview expertise. Covers 1 topics: China Standards Overview.
 tags: [automotive, automotive-china-standards-overview]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive China Standards Overview

@@ -3,6 +3,9 @@ name: automotive-diagnostics
 description: >
   Automotive Diagnostics expertise. Covers 8 topics: Diagnostic Tooling, Diagnostics_Deliverables, Doip Ethernet Diagnostics, Dtc Management, Flash Reprogramming.
 tags: [automotive, automotive-diagnostics]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Diagnostics

@@ -3,6 +3,9 @@ name: automotive-ecu-systems
 description: >
   Automotive Ecu Systems expertise. Covers 8 topics: Bcm Body Control, Bms Battery Management, Domain Controller Integration, Ivi Infotainment Systems, Pdu Power Distribution.
 tags: [automotive, automotive-ecu-systems]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Ecu Systems

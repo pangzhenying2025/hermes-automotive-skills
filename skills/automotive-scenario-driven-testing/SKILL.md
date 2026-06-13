@@ -3,6 +3,9 @@ name: automotive-scenario-driven-testing
 description: >
   Automotive Scenario Driven Testing expertise. Covers 1 topics: Scenario Driven Testing.
 tags: [automotive, automotive-scenario-driven-testing]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Scenario Driven Testing

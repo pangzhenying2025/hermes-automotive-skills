@@ -3,6 +3,9 @@ name: automotive-ai-ecu
 description: >
   Automotive Ai Ecu expertise. Covers 5 topics: Camera Vision Ai, Driver Monitoring Systems, Edge Ai Deployment, Neural Processing Units, Voice Nlu Automotive.
 tags: [automotive, automotive-ai-ecu]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Ai Ecu

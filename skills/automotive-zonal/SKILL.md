@@ -3,6 +3,9 @@ name: automotive-zonal
 description: >
   Automotive Zonal expertise. Covers 5 topics: Automotive Ethernet, Network Security Zonal, Service Oriented Communication, Zonal Architecture Design, Zone Controller Development.
 tags: [automotive, automotive-zonal]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Zonal

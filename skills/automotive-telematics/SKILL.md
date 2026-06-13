@@ -3,6 +3,9 @@ name: automotive-telematics
 description: >
   Expert skill in cellular focusing on telematics domain applications. Covers 40 topics across telematics domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-telematics, autosar, cellular, emergency-call, gps, iso-26262, satellite, telematics]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Telematics

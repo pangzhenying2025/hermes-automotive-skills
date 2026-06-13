@@ -3,6 +3,9 @@ name: china-sotif
 description: >
   China standard: Sotif. # 中国 SOTIF 标准集 — GB/T 43267 + CSAE 316.1/316.2 + CSAE 336
 tags: [automotive, china-standards, sotif]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Sotif — China Standard

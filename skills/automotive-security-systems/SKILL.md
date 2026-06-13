@@ -3,6 +3,9 @@ name: automotive-security-systems
 description: >
   Expert skill in alarm focusing on security-systems domain applications. Covers 40 topics across security-systems domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [alarm, automotive, automotive-security-systems, autosar, geofencing, immobilizer, iso-26262, security-systems, tracking]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Security Systems

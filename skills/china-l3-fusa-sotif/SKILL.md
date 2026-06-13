@@ -3,6 +3,9 @@ name: china-l3-fusa-sotif
 description: >
   China standard: L3 Fusa Sotif. # L3 有条件自动驾驶系统 功能安全和预期功能安全技术要求
 tags: [automotive, china-standards, l3-fusa-sotif]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # L3 Fusa Sotif — China Standard

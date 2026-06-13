@@ -3,6 +3,9 @@ name: automotive-battery-lifecycle
 description: >
   Expert knowledge of robotic disassembly systems for battery packs including module separation, high-voltage safety, X-ray sorting, and barcode tracking. Covers 20 topics across battery-lifecycle domain. Includes 20 skill files covering ATEX Directive 2014/34/EU (explosion protection), ATEX Directive for explosion protection, Basel Convention Annex IX B1090, Basel Convention Battery Transport, Battery-grade lithium purity specifications (>99.5% Li2CO3), Battery-grade material specifications (automotive OEM specs), Battery-grade sulfate purity specifications, EU Battery Regulation 2023/1542 and more.
 tags: [automation, automotive, automotive-battery-lifecycle, baas, backup-power, battery-lifecycle, battery-passport, black-mass, blockchain, bms, carbon-footprint, carbonate, cathode, cell-replacement, circular-economy, cobalt, compliance, direct-recycling, disassembly, economics, eis, environmental-impact, epr, ess, eu-regulation, financial-modeling, frequency-regulation, gba, grid-scale, grid-services, hydrometallurgy, hydroxide, lca, leaching, leasing, lithium-recovery, machine-learning, material-recovery, mechanical-processing, metal-recovery, nickel, prognostics, pyrometallurgy, recycling, regulatory, relithiation, remanufacturing, residential-ess, robotics, rul-prediction, second-life, shredding, smelting, soh, solar, solvent-extraction, stationary-ess, stationary-storage, testing, traceability, v2g, vpp]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Battery Lifecycle

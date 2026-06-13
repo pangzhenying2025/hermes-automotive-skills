@@ -3,6 +3,9 @@ name: automotive-fuel-system
 description: >
   Expert skill in fuel pump focusing on fuel-system domain applications. Covers 30 topics across fuel-system domain. Includes 30 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-fuel-system, autosar, fuel-pump, fuel-system, injection, iso-26262, vapor-management]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Fuel System

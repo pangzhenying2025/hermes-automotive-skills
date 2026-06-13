@@ -3,6 +3,9 @@ name: automotive-charging
 description: >
   Expert skill in 800V EV platform architecture design, covering SiC power electronics, ultra-fast charging (250-350 kW), backward compatibility with 400V infrastructure, and efficiency advantages. Covers 20 topics across charging-infrastructure domain. Includes 20 skill files covering ANSI C84.1 Voltage ratings for electric power systems, CHAdeMO 1.0/1.2 (up to 62.5 kW), CHAdeMO 2.0 (up to 400 kW), CHAdeMO 2.0/3.0 CAN-based protocol, CHAdeMO 3.0 (up to 900 kW with ChaoJi), CISPR 11 EMC limits for wireless charging systems, CISPR 25 Limits for conducted/radiated EMI in vehicles, CharIN MCS specification and more.
 tags: [800v-platform, adapter, automotive, automotive-charging-infrastructure, backup-power, billing, cable-cooling, camping, can-bus, ccs, chademo, charging-infrastructure, china, contactors, control-systems, dc-fast-charging, demand-response, depot-charging, derating, emc, emsp, evse, exi, firmware, gb-t, gfci, grid-impact, hardware-design, harmonics, heavy-duty, high-voltage, iec-61851, inductive-coupling, insulation-monitoring, inverter, islanding, iso-15118, liquid-cooling, llc, load-balancing, load-management, mcs, megawatt-charging, metering, nacs, ocpi, onboard-charger, optimization, payment-processing, pfc, pi-controller, pki, plc, plug-and-charge, portable-power, power-electronics, power-quality, renewable-energy, roaming, sae-j2954, sae-j3400, safety, safety-standards, sic-mosfet, smart-charging, tesla, thermal-management, tls, transformer-loading, ul-2594, ultra-fast-charging, v2g, v2h, v2l, vehicle-to-home, vehicle-to-load, voltage-drop, wireless-charging, wpt]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Charging Infrastructure

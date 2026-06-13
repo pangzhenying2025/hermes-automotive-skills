@@ -3,6 +3,9 @@ name: automotive-calibration
 description: >
   Expert skill in adas tuning focusing on calibration domain applications. Covers 141 topics across calibration domain. Includes 141 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [adas-tuning, automotive, automotive-calibration, autosar, calibration, comfort-tuning, doe-methods, drivability-tuning, emissions-optimization, engine-calibration, fuel-economy, iso-26262, model-based-calibration, performance-optimization, transmission-calibration]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Calibration

@@ -3,6 +3,9 @@ name: automotive-steering
 description: >
   Expert skill in eps focusing on steering domain applications. Covers 40 topics across steering domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-steering, autosar, eps, iso-26262, lane-centering, steering, steering-feel, torque-overlay]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Steering

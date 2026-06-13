@@ -3,6 +3,9 @@ name: china-odd
 description: >
   China standard: Odd. # 自动驾驶系统设计运行条件（ODD）标准
 tags: [automotive, china-standards, odd]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Odd — China Standard

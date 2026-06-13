@@ -3,6 +3,9 @@ name: automotive-occupant-safety
 description: >
   Expert skill in airbags focusing on occupant-safety domain applications. Covers 40 topics across occupant-safety domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [airbags, automotive, automotive-occupant-safety, autosar, child-safety, iso-26262, occupant-safety, seatbelts, whiplash-protection]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Occupant Safety

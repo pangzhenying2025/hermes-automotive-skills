@@ -3,6 +3,9 @@ name: automotive-suspension
 description: >
   Expert skill in active suspension focusing on suspension domain applications. Covers 30 topics across suspension domain. Includes 30 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [active-suspension, adaptive-damping, air-suspension, automotive, automotive-suspension, autosar, iso-26262, suspension]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Suspension

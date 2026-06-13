@@ -3,6 +3,9 @@ name: china-l2-adas-safety
 description: >
   China standard: L2 Adas Safety. # L2 组合驾驶辅助系统安全要求（强制性国标草案）
 tags: [automotive, china-standards, l2-adas-safety]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # L2 Adas Safety — China Standard

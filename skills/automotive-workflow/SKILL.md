@@ -3,6 +3,9 @@ name: automotive-workflow
 description: >
   Agile Scrum methodology adapted for automotive software projects Covers 3 topics across automotive-workflow domain.
 tags: [automotive, automotive-workflow]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Workflow

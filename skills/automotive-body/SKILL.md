@@ -3,6 +3,9 @@ name: automotive-body
 description: >
   Expert skill in body control module focusing on body domain applications. Covers 120 topics across body domain. Includes 120 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-body, autosar, body, body-control-module, central-locking, door-systems, iso-26262, keyless-entry, lighting-control, mirror-control, seat-control, trunk-automation, window-control, wiper-systems]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Body

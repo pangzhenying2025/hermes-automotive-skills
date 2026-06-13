@@ -3,6 +3,9 @@ name: automotive-audio
 description: >
   Expert skill in active noise cancellation focusing on audio domain applications. Covers 40 topics across audio domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [active-noise-cancellation, amplifier, audio, automotive, automotive-audio, autosar, iso-26262, sound-tuning, speakers]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Audio

@@ -3,6 +3,9 @@ name: automotive-dfm-benchmarking
 description: >
   Automotive Dfm Benchmarking expertise. Covers 1 topics: Dfm Benchmarking.
 tags: [automotive, automotive-dfm-benchmarking]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Dfm Benchmarking

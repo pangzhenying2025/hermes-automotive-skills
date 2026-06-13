@@ -3,6 +3,9 @@ name: automotive-sdv
 description: >
   Automotive Sdv expertise. Covers 6 topics: Cloud Vehicle Integration, Containerized Vehicle Apps, Digital Twin Vehicles, Ota Update Systems, Vehicle App Stores.
 tags: [automotive, automotive-sdv]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Sdv

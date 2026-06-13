@@ -3,6 +3,9 @@ name: automotive-sotif-highway-testing
 description: >
   Automotive Sotif Highway Testing expertise. Covers 1 topics: Sotif Highway Testing.
 tags: [automotive, automotive-sotif-highway-testing]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Sotif Highway Testing

@@ -3,6 +3,9 @@ name: automotive-cloud
 description: >
   Expert skill in big data focusing on cloud domain applications. Covers 126 topics across cloud domain. Includes 126 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-cloud, autosar, big-data, cloud, cloud-connectivity, cloud-services, data-analytics, edge-computing, fleet-management, iso-26262, machine-learning-ops, predictive-analytics, remote-monitoring]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Cloud

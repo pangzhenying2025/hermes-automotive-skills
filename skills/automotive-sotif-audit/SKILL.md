@@ -3,6 +3,9 @@ name: automotive-sotif-audit
 description: >
   Automotive Sotif Audit expertise. Covers 1 topics: Sotif Audit.
 tags: [automotive, automotive-sotif-audit]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Sotif Audit

@@ -3,6 +3,9 @@ name: automotive-tools
 description: >
   Python tool router, LLM council, adapters, detectors, KB builder. 73 Python files, 0 shell scripts.
 tags: [automotive, tools, tools]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Tools

@@ -3,6 +3,9 @@ name: automotive-infotainment
 description: >
   Expert skill in app integration focusing on infotainment domain applications. Covers 252 topics across infotainment domain. Includes 252 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [app-integration, audio-systems, automotive, automotive-infotainment, autosar, bluetooth, connectivity, display-systems, gesture-control, hmi-design, infotainment, iso-26262, navigation, nfc, ota-updates, smartphone-integration, telematics, voice-control, wifi]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Infotainment

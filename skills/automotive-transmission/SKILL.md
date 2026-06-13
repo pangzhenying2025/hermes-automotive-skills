@@ -3,6 +3,9 @@ name: automotive-transmission
 description: >
   Expert skill in amt focusing on transmission domain applications. Covers 50 topics across transmission domain. Includes 50 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [amt, automotive, automotive-transmission, autosar, cvt, dct, iso-26262, shift-strategy, torque-converter, transmission]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Transmission

@@ -3,6 +3,9 @@ name: automotive-sotif
 description: >
   Analysis of ML model and algorithm limitations including false positives/negatives, domain shift, adversarial inputs, and ODD boundary behavior. Covers 15 topics across sotif domain. Includes 15 skill files covering ASAM OpenDRIVE 1.7, ASAM OpenSCENARIO 2.0, GDPR (Data Privacy), ISO 11064 Ergonomics, ISO 19206 Road Vehicles Ultrasonic, ISO 21448 SOTIF, ISO 26262 Functional Safety, ISO 26262-3 (Hazard Analysis) and more.
 tags: [acceptable-risk, acceptance-criteria, adas, adversarial-robustness, adversarial-testing, algorithm-insufficiency, area-1, area-2, area-3, area-4, automotive, automotive-sotif, autonomous-driving, camera, carla, concept-drift, continuous-improvement, corner-case-generation, corner-cases, coverage, coverage-metrics, database, degraded-conditions, disengagement-analysis, driver-monitoring, false-positives, field-monitoring, field-testing, fleet-data, fleet-monitoring, fmea, functional-insufficiency, functional-safety, hmi-design, human-baseline, human-factors, iso-21448, known-safe, known-unsafe, lidar, mileage-targets, misuse, mitigation, ml-safety, mode-confusion, model-verification, multi-sensor-fusion, nominal-scenarios, odd, odd-boundary, odd-exclusion, ood-detection, openscenario, ota-updates, out-of-distribution, overreliance, parameter-variation, perception, radar, requirements-validation, residual-risk, risk-evaluation, safety-case, scenario-analysis, scenario-catalog, scenario-testing, sensor-insufficiency, shadow-mode, simulation, simulation-testing, sotif, statistical-analysis, statistical-confidence, statistical-validation, stpa, takeover-request, test-generation, traceability, training-data, triggering-conditions, unknown-safe, unknown-unsafe, validation, validation-strategy, verification]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Sotif

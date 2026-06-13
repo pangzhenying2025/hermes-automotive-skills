@@ -3,6 +3,9 @@ name: automotive-access-control
 description: >
   Expert skill in biometric focusing on access-control domain applications. Covers 40 topics across access-control domain. Includes 40 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [access-control, automotive, automotive-access-control, autosar, biometric, iso-26262, nfc-key, phone-as-key, smart-key]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Access Control

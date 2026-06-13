@@ -3,6 +3,9 @@ name: automotive-crash-avoidance
 description: >
   Expert skill in aeb focusing on crash-avoidance domain applications. Covers 30 topics across crash-avoidance domain. Includes 30 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [aeb, automotive, automotive-crash-avoidance, autosar, crash-avoidance, iso-26262, multi-collision-brake, pre-crash]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Crash Avoidance

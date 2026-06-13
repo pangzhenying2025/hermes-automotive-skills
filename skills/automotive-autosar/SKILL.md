@@ -3,6 +3,9 @@ name: automotive-autosar
 description: >
   Expert skill in adaptive platform focusing on autosar domain applications. Covers 264 topics across autosar domain. Includes 264 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [adaptive-platform, automotive, automotive-autosar, autosar, classic-platform, com-stack, complex-drivers, crypto-stack, diagnostic-stack, ecu-abstraction, iso-26262, memory-stack, nm-stack, rte, security-modules, service-layer]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Autosar

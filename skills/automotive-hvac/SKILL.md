@@ -3,6 +3,9 @@ name: automotive-hvac
 description: >
   Expert skill in ac systems focusing on hvac domain applications. Covers 108 topics across hvac domain. Includes 108 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [ac-systems, air-distribution, air-quality, automotive, automotive-hvac, autosar, climate-control, defrost-defogg, heat-pump-systems, heating-systems, hvac, iso-26262, multi-zone-control, thermal-comfort]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Hvac

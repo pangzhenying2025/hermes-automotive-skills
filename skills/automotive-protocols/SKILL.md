@@ -3,6 +3,9 @@ name: automotive-protocols
 description: >
   Expert skill in BroadR-Reach automotive Ethernet physical layer (100BASE-T1) for cost-effective high-speed networking over single twisted pair. Covers 8 topics across automotive-protocols domain.
 tags: [automotive, automotive-protocols]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Protocols

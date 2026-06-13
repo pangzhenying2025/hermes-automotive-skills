@@ -3,6 +3,9 @@ name: automotive-powertrain
 description: >
   Expert skill in battery management focusing on powertrain domain applications. Covers 300 topics across powertrain domain. Includes 300 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-powertrain, autosar, battery-management, charging-systems, cvt-control, emissions-control, energy-management, ev-propulsion, fuel-injection, hybrid-systems, ice-control, ignition-systems, inverter-control, iso-26262, motor-control, powertrain, thermal-management, transmission, turbocharger-control]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Powertrain

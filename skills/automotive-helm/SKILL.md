@@ -3,6 +3,9 @@ name: automotive-helm
 description: >
   Helm charts for automotive cloud services. 3 configuration files.
 tags: [automotive, devops, helm]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Helm

@@ -3,6 +3,9 @@ name: automotive-braking
 description: >
   Expert skill in brake blending focusing on braking domain applications. Covers 50 topics across braking domain. Includes 50 skill files covering ASPICE Level 3, AUTOSAR 4.4, ISO 21434, ISO 26262.
 tags: [automotive, automotive-braking, autosar, brake-blending, braking, ebb, ehb, ipb, iso-26262, pedal-feel]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Braking

@@ -4,6 +4,9 @@ description: >
   39 agent definitions for specialized automotive roles: safety engineer, ADAS architect, AUTOSAR expert,
   BMS engineer, cybersecurity analyst, SOTIF specialist, and more.
 tags: [automotive, agents, roles, safety, adas, autosar]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Agent Definitions

@@ -3,6 +3,9 @@ name: automotive-ml
 description: >
   Automotive Ml expertise. Covers 6 topics: Anomaly Detection, Driver Behavior Analysis, Energy Optimization, Fleet Analytics, Predictive Maintenance.
 tags: [automotive, automotive-ml]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Ml

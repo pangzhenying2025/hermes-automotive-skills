@@ -3,6 +3,9 @@ name: automotive-cybersecurity
 description: >
   Automotive Cybersecurity expertise. Covers 6 topics: Intrusion Detection Prevention, Iso 21434 Compliance, Penetration Testing Automotive, Secure Boot Chain, Secure Software Development.
 tags: [automotive, automotive-cybersecurity]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Cybersecurity

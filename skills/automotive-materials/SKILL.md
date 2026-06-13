@@ -3,6 +3,9 @@ name: automotive-materials
 description: >
   Sound deadening materials, NVH barriers, dash insulation, wheel arch liners, absorption coefficients Covers 25 topics across advanced-materials domain. Includes 25 skill files covering AEC-Q200 (passive component qualification), ASTM D standards, IEEE 1451 (smart transducer interface), ISO 11452 (electromagnetic compatibility), ISO 15765 (CAN communication for energy management), ISO 16750, ISO 2416 (suspension testing), ISO 26262 (functional safety for active safety devices) and more.
 tags: [acoustic-materials, actuators, adaptive-suspension, adhesive-technology, advanced, advanced-materials, aerogel-insulation, ahss-ultra-high-strength-steel, aluminum-joining, anti-microbial-surfaces, automotive, automotive-advanced-materials, bio-based-plastics, cfrp-composites, corrosion-engineering, crashworthiness-materials, electroactive-polymers, energy-harvesting, fatigue-analysis, glass-technology, graphene-applications, magnesium-alloys, magneto-rheological, metamaterials, mr-fluids, multi-material-design, nanomaterials-automotive, piezoelectric, pzt, rubber-elastomers, seebeck-effect, self-healing-coatings, semi-active-control, sensors, shape-memory-alloys, sma, smart-materials, teg, thermal-actuation, thermal-interface-materials, thermoelectric, vibration-damping, waste-heat-recovery]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Advanced Materials

@@ -3,6 +3,9 @@ name: automotive-safety-analysis
 description: >
   Common cause failure analysis per ISO 26262-9 Covers 4 topics across safety-analysis domain. Includes 4 skill files covering .
 tags: [argumentation, automotive, automotive-safety-analysis, common-cause, dfa, eta, event-tree, gsn, hazard-analysis, iso-26262, safety-analysis, safety-case, stpa]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive Safety Analysis

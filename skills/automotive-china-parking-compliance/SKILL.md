@@ -3,6 +3,9 @@ name: automotive-china-parking-compliance
 description: >
   Automotive China Parking Compliance expertise. Covers 1 topics: China Parking Compliance.
 tags: [automotive, automotive-china-parking-compliance]
+version: 1.0.0
+license: MIT
+metadata.hermes.tags: []
 ---
 
 # Automotive China Parking Compliance
